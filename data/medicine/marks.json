@@ -87,6 +87,22 @@
       "note": "auto: no clean answer within 5 sessions",
       "auto": true,
       "updated": "2026-11-13T03:28:46Z"
+    },
+    "divis_q2": {
+      "status": "none",
+      "basis": "unclear",
+      "evidence": "",
+      "note": "auto: no clean answer within 5 sessions",
+      "auto": true,
+      "updated": "2026-11-17T05:09:04Z"
+    },
+    "fujifilm_h1": {
+      "status": "none",
+      "basis": "unclear",
+      "evidence": "",
+      "note": "auto: no clean answer within 5 sessions",
+      "auto": true,
+      "updated": "2026-11-17T05:09:04Z"
     }
   },
   "forecasts": []

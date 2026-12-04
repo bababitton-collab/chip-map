@@ -55,6 +55,14 @@
       "note": "auto: no clean answer within 5 sessions",
       "auto": true,
       "updated": "2026-11-12T03:56:59Z"
+    },
+    "bachem_cmd": {
+      "status": "none",
+      "basis": "unclear",
+      "evidence": "",
+      "note": "auto: no clean answer within 5 sessions",
+      "auto": true,
+      "updated": "2026-12-04T05:39:02Z"
     }
   },
   "forecasts": []

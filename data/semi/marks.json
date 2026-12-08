@@ -271,6 +271,14 @@
       "note": "auto: no clean answer within 5 sessions",
       "auto": true,
       "updated": "2026-11-27T05:11:59Z"
+    },
+    "mofcom_ga": {
+      "status": "none",
+      "basis": "unclear",
+      "evidence": "",
+      "note": "auto: no clean answer within 5 sessions",
+      "auto": true,
+      "updated": "2026-12-08T08:21:53Z"
     }
   },
   "forecasts": []

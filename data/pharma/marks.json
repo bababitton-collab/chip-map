@@ -63,6 +63,14 @@
       "note": "auto: no clean answer within 5 sessions",
       "auto": true,
       "updated": "2026-12-04T05:39:02Z"
+    },
+    "gerresheimer_q4": {
+      "status": "none",
+      "basis": "unclear",
+      "evidence": "",
+      "note": "auto: no clean answer within 5 sessions",
+      "auto": true,
+      "updated": "2026-12-08T08:21:54Z"
     }
   },
   "forecasts": []

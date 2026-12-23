@@ -103,6 +103,14 @@
       "note": "auto: no clean answer within 5 sessions",
       "auto": true,
       "updated": "2026-12-08T08:21:54Z"
+    },
+    "powl_q4": {
+      "status": "none",
+      "basis": "unclear",
+      "evidence": "",
+      "note": "auto: no clean answer within 5 sessions",
+      "auto": true,
+      "updated": "2026-12-23T03:27:13Z"
     }
   },
   "forecasts": []
